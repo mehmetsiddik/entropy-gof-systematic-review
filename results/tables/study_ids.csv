@@ -1,0 +1,117 @@
+S,ID,year,first_author,AI_confidence,level
+S1,66,2022,Al-Labadi,high,L2
+S2,168,2022,Alba-Fernandez,low,L4
+S3,4,2022,Basu,low,L1
+S4,216,2022,Benchiha,high,L4
+S5,186,2022,Cadirci,high,L2
+S6,339,2022,Chagas E.T.C.,high,L3
+S7,28,2022,Jaenada,high,L4
+S8,255,2022,Khammar,high,L1
+S9,237,2022,Klimova,low,L1
+S10,170,2022,Kong,high,L4
+S11,57,2022,Lemonte,low,L4
+S12,3,2022,Mittelhammer,high,L2
+S13,14,2022,Mohamed,high,L2
+S14,153,2022,Noughabi,high,L4
+S15,171,2022,Noughabi,high,L4
+S16,284,2022,Sarmadi,low,L3
+S17,11,2022,Son,low,L1
+S18,314,2022,Zardasht V.,high,L4
+S19,125,2022,Zhang,low,L4
+S20,54,2023,Al-Labadi,high,L3
+S21,133,2023,Antonopoulos,low,L1
+S22,6,2023,Bahçeci,high,L2
+S23,291,2023,Bennett,low,L3
+S24,15,2023,Chen,high,L1
+S25,312,2023,Dümbgen L.,low,L1
+S26,85,2023,Eleftherios,low,L3
+S27,79,2023,Friedrich,low,L3
+S28,264,2023,Gao,low,L4
+S29,1,2023,Nascimento,high,L4
+S30,249,2023,Ndwandwe,high,L2
+S31,211,2023,Noughabi,high,L4
+S32,214,2023,Omidi,high,L4
+S33,167,2023,Pakyari,low,L4
+S34,182,2023,Pekgör,low,L2
+S35,156,2023,Puchkin,high,L1
+S36,39,2023,Silva,high,L4
+S37,13,2023,Wang,low,L4
+S38,55,2024,Al-Labadi,high,L3
+S39,185,2024,Baghel,low,L1
+S40,197,2024,Baghel,low,L4
+S41,16,2024,Bahçeci,high,L2
+S42,183,2024,Balakrishnan,low,L1
+S43,2,2024,Cao,low,L3
+S44,126,2024,Carvajal-Rodríguez,low,L1
+S45,62,2024,Chakraborty,low,L1
+S46,210,2024,Chakraborty,high,L4
+S47,100,2024,Frery,high,L4
+S48,163,2024,Noughabi,high,L4
+S49,174,2024,Noughabi,low,L4
+S50,40,2024,Sakr,high,L4
+S51,190,2024,Sarkar,high,L4
+S52,50,2024,Shternshis,high,L3
+S53,60,2024,Sun,low,L1
+S54,76,2024,Sun,low,L3
+S55,184,2024,Taneichi,high,L1
+S56,102,2024,Vinholi,high,L3
+S57,227,2024,Zendehdel,high,L4
+S58,155,2025,Al-Labadi,high,L4
+S59,373,2025,Alavi S.Q.,high,L4
+S60,80,2025,Alomani,high,L2
+S61,349,2025,Alpala J.,high,L4
+S62,194,2025,Alshehri,high,L4
+S63,172,2025,Cadirci,high,L4
+S64,341,2025,Cheng P.E.,low,L3
+S65,350,2025,Feng Z.,high,L4
+S66,23,2025,Ferreira,high,L4
+S67,33,2025,Goehle,low,L1
+S68,25,2025,Harsha,high,L1
+S69,160,2025,Kong,high,L4
+S70,180,2025,Madukaife,high,L4
+S71,127,2025,Miao,high,L2
+S72,178,2025,Nezhad,high,L4
+S73,189,2025,Nezhad,high,L4
+S74,198,2025,Nezhad,high,L4
+S75,158,2025,Noughabi,high,L4
+S76,166,2025,Noughabi,high,L4
+S77,371,2025,Noughabi H.A.,high,L4
+S78,254,2025,Saranya,high,L3
+S79,327,2025,Williams D.R.,high,L4
+S80,45,2026,Addabbo,low,L3
+S81,221,2026,Ahmadi,low,L4
+S82,177,2026,Al-Labadi,high,L4
+S83,230,2026,Al-Labadi,low,L4
+S84,381,2026,Al-Labadi L.,low,L3
+S85,165,2026,Alavi,low,L4
+S86,377,2026,Alba-Fernández M.V.,high,L4
+S87,353,2026,Alizadeh Noughabi H.,high,L4
+S88,75,2026,Alpala,high,L3
+S89,192,2026,Alqefari,high,L4
+S90,135,2026,Alshehri,high,L4
+S91,5,2026,Balakrishnan,high,L1
+S92,208,2026,Chakraborty,high,L4
+S93,105,2026,Corander,low,L1
+S94,145,2026,Danish,low,L3
+S95,209,2026,El Hannoun,high,L2
+S96,119,2026,Fallahpour,low,L1
+S97,95,2026,Kharazmi,low,L3
+S98,88,2026,Maadani,low,L1
+S99,73,2026,Maji,low,L2
+S100,97,2026,Makeienko,low,L3
+S101,306,2026,Mittelhammer R.,high,L4
+S102,176,2026,Nezhad,high,L4
+S103,187,2026,Nezhad,high,L4
+S104,219,2026,Nezhad,high,L4
+S105,154,2026,Noughabi,high,L4
+S106,162,2026,Noughabi,high,L4
+S107,188,2026,Noughabi,high,L4
+S108,191,2026,Noughabi,high,L4
+S109,193,2026,Philip,high,L4
+S110,10,2026,Purkayastha,high,L4
+S111,274,2026,Shaikh,low,L3
+S112,58,2026,Tang,high,L2
+S113,200,2026,Ulyanov,high,L1
+S114,129,2026,Vecer,high,L4
+S115,205,2026,Zheng,low,L4
+S116,195,2026,Çadirci,high,L2
