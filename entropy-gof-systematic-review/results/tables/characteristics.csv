@@ -1,0 +1,36 @@
+Field,Category,n,percent
+Family,KL,50,43.1
+Family,Shannon,24,20.7
+Family,phi_power,21,18.1
+Family,CRE_extropy,11,9.5
+Family,Renyi,10,8.6
+Family,Tsallis,8,6.9
+Family,JS_Hellinger,4,3.4
+Family,other,11,9.5
+Test problem,other_GoF,43,37.1
+Test problem,exponentiality,17,14.7
+Test problem,normality,6,5.2
+Test problem,uniformity,4,3.4
+Test problem,two_sample,11,9.5
+Test problem,independence,9,7.8
+Test problem,change_detection,8,6.9
+Test problem,other,32,27.6
+Data setting,complete,39,33.6
+Data setting,multivariate,20,17.2
+Data setting,censored,18,15.5
+Data setting,discrete,17,14.7
+Data setting,time_series,15,12.9
+Data setting,fuzzy,3,2.6
+Data setting,other,16,13.8
+Estimator,empirical,36,31.0
+Estimator,parametric,26,22.4
+Estimator,kernel,10,8.6
+Estimator,spacing,9,7.8
+Estimator,kNN,4,3.4
+Estimator,other,17,14.7
+Estimator,not_stated,14,12.1
+Power study,yes,75,64.7
+Power study,no,18,15.5
+Power study,unclear,23,19.8
+Real data,yes,81,69.8
+Real data,no,35,30.2
